@@ -1,0 +1,16 @@
+{
+  "name": "daily-kanakku-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright and TypeScript tests for the Daily Kanakku expense tracker",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed --project=chromium",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
